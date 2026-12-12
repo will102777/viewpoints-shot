@@ -2,16 +2,16 @@
 
 **從一句地名，走到 Blender 裡能播放的分鏡。** 先試走鏡頭，再決定哪些地方值得精細建模。
 
-[English](README.md) · [下載離線工具](https://github.com/will102777/viewpoints-shot/archive/refs/heads/main.zip) · [直接下載 Blender 範例](https://raw.githubusercontent.com/will102777/viewpoints-shot/main/examples/taipei.blend) · [換景技能](skills/blender-location-prompt/SKILL.md)
+[**線上試用**](https://will102777.github.io/viewpoints-shot/?lang=zh) · [English](README.md) · [下載離線工具](https://github.com/will102777/viewpoints-shot/archive/refs/heads/main.zip) · [直接下載 Blender 範例](https://raw.githubusercontent.com/will102777/viewpoints-shot/main/examples/taipei.blend) · [換景技能](skills/blender-location-prompt/SKILL.md)
 
-[![同一組機位拍攝台北 101 與風阻尼球，左為簡化模型，右為完整場景](media/reel.gif)](examples/taipei.blend)
+[![同一組機位拍攝台北 101 與風阻尼球，左為簡化模型，右為完整場景](media/reel.gif)](https://will102777.github.io/viewpoints-shot/?lang=zh&shot=8)
 
 左邊是這個專案能建立的預演模型，右邊是另外製作的 Blender 寫實成片。上圖加速比較兩個鏡頭，工具內可用原速觀看兩段完整預覽。
 
 ## 先看第 39 秒
 
-1. 下載專案並解壓縮，雙擊 **[index.html](index.html)**，點右上角「繁中」。無須安裝套件、登入或填 API 金鑰。
-2. 在下方選擇**風阻尼球**，依序切換**成片、預演、軌跡**。畫格會停在第 **937 格**，可以對照鋼纜怎麼遮住球面、模型如何安排、攝影機往哪裡移。
+1. [點這裡直接看第 937 格](https://will102777.github.io/viewpoints-shot/?lang=zh&shot=8)。離線使用時，下載專案並解壓縮，雙擊 **[index.html](index.html)**，再點右上角「繁中」。無須登入或填 API 金鑰。
+2. 選到第 8 鏡「風阻尼球」後，依序切換 **成片、預演、軌跡**。畫格會停在第 **937 格**，可以對照鋼纜怎麼遮住球面、模型如何安排、攝影機往哪裡移。
 3. 用 Blender 4.5 LTS 開啟 **[examples/taipei.blend](examples/taipei.blend)**，按空白鍵播放或直接跳到第 937 格。把焦段從 18.6 mm 改成 35 mm，看看哪幾條鋼索離開畫面。
 
 網頁中兩段預覽皆為無聲、960 × 540、每秒 24 格。專案附台北簡化模型，完整寫實製作場景另存。

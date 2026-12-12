@@ -2,16 +2,16 @@
 
 **Turn a place name into a Blender camera plan.** Rehearse the cuts before you build the set.
 
-[繁體中文](README.zh-TW.md) · [Download the offline planner](https://github.com/will102777/viewpoints-shot/archive/refs/heads/main.zip) · [Get the Blender scene](https://raw.githubusercontent.com/will102777/viewpoints-shot/main/examples/taipei.blend) · [Agent skill](skills/blender-location-prompt/SKILL.md)
+[**Try the live demo**](https://will102777.github.io/viewpoints-shot/) · [繁體中文](README.zh-TW.md) · [Download ZIP](https://github.com/will102777/viewpoints-shot/archive/refs/heads/main.zip) · [Get the Blender scene](https://raw.githubusercontent.com/will102777/viewpoints-shot/main/examples/taipei.blend) · [Agent skill](skills/blender-location-prompt/SKILL.md)
 
-[![Two matched views of Taipei 101 and its mass damper. The left half shows the generated Blender layout. The right half shows the finished reference film.](media/reel.gif)](examples/taipei.blend)
+[![Two matched views of Taipei 101 and its mass damper. The left half shows the generated Blender layout. The right half shows the finished reference film.](media/reel.gif)](https://will102777.github.io/viewpoints-shot/?shot=8)
 
 *The same moves, side by side.* Left is the editable scene in this repo. Right is a separate, fully dressed production made in Blender. The comparison runs faster than real time. Both full-length previews are in the planner.
 
-## Try the 39-second cut
+## Try the cut at 00:39
 
-1. Download and unzip the project. Open **[index.html](index.html)** in a browser. Everything runs locally, with no server, sign-up or API key.
-2. Select **The pendulum** in the filmstrip. Switch **Render → Layout → Path**. The cut stays on frame **937** as you go from the finished shot to the geometry and then the camera move.
+1. [Open the planner at frame 937](https://will102777.github.io/viewpoints-shot/?shot=8) in your browser. To work offline, download the ZIP, unpack it and open **[index.html](index.html)**. No sign-up or API key required.
+2. With **The pendulum** selected in the filmstrip, try all three views. Select **Render → Layout → Path**. The cut stays on frame **937** as you go from the finished shot to the geometry and then the camera move.
 3. Open **[examples/taipei.blend](examples/taipei.blend)** in Blender 4.5 LTS. Press Space or jump to frame 937. The camera is already on the timeline. Try changing the lens from 18.6 mm to 35 mm and see which cables leave the frame.
 
 The browser previews are silent, 960 × 540 and 24 fps. The project includes a simplified Taipei set. The detailed production set is separate.
