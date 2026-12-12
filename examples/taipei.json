@@ -1,0 +1,299 @@
+{
+  "version": 1,
+  "title": "Taipei 101",
+  "title_zh": "台北 101",
+  "fps": 24,
+  "seconds": 60,
+  "shots": [
+    {
+      "name": "After rain",
+      "name_zh": "雨歇",
+      "start": 0,
+      "end": 6,
+      "lens": 25,
+      "from": [
+        634,
+        -510,
+        274
+      ],
+      "to": [
+        476,
+        -582,
+        305
+      ],
+      "aim_from": [
+        -26,
+        -25,
+        249
+      ],
+      "aim_to": [
+        -20,
+        -21,
+        252
+      ],
+      "note": "Rise past the roofs. Hold the tower steady as two faces of its glass pick up different skies.",
+      "note_zh": "越過錯落的屋頂，讓塔身穩在畫裡，看相鄰兩面玻璃分別接住冷暖天光。"
+    },
+    {
+      "name": "Station exit",
+      "name_zh": "捷運口",
+      "start": 6,
+      "end": 10,
+      "lens": 39,
+      "from": [
+        -111,
+        -92,
+        2.1
+      ],
+      "to": [
+        -103,
+        -91.8,
+        1.63
+      ],
+      "aim_from": [
+        -98,
+        -78.5,
+        2.52
+      ],
+      "aim_to": [
+        -99,
+        -79.2,
+        2.44
+      ],
+      "note": "Ease down to the red station marker. Let the awning pass between the camera and the plaza.",
+      "note_zh": "降至紅色站牌高度，讓出口雨棚從鏡頭與廣場之間掠過。"
+    },
+    {
+      "name": "Xinyi Road",
+      "name_zh": "信義路",
+      "start": 10,
+      "end": 14,
+      "lens": 35,
+      "from": [
+        -39,
+        -94,
+        2.3
+      ],
+      "to": [
+        -30,
+        -94,
+        1.85
+      ],
+      "aim_from": [
+        -19,
+        -85,
+        1.9
+      ],
+      "aim_to": [
+        -18,
+        -84,
+        1.93
+      ],
+      "note": "Track with the curb. Watch the bus slide against the shop windows beyond the lane.",
+      "note_zh": "沿路緣平移，讓公車車身和車道另一側的櫥窗錯開。"
+    },
+    {
+      "name": "Between rides",
+      "name_zh": "候車之間",
+      "start": 14,
+      "end": 19,
+      "lens": 36,
+      "from": [
+        -10,
+        -83.1,
+        1.25
+      ],
+      "to": [
+        -5,
+        -82.5,
+        1.16
+      ],
+      "aim_from": [
+        -5,
+        -79,
+        1.13
+      ],
+      "aim_to": [
+        -1,
+        -78.5,
+        1.23
+      ],
+      "note": "Move at saddle height. Separate each bicycle from the next as the rack opens up in depth.",
+      "note_zh": "降到車座高度橫移，從交疊的車把間看出每一輛車的距離。"
+    },
+    {
+      "name": "A quiet table",
+      "name_zh": "雨後一席",
+      "start": 19,
+      "end": 24,
+      "lens": 39,
+      "from": [
+        14,
+        -67,
+        1.49
+      ],
+      "to": [
+        19,
+        -66.8,
+        1.8
+      ],
+      "aim_from": [
+        21,
+        -60,
+        1.34
+      ],
+      "aim_to": [
+        24,
+        -60,
+        1.53
+      ],
+      "note": "Pass an empty seat, then rise just enough to reveal what someone left on the table.",
+      "note_zh": "從空椅旁經過，稍微抬高視點，露出桌上還沒收走的杯子。"
+    },
+    {
+      "name": "Songzhi Road",
+      "name_zh": "松智路",
+      "start": 24,
+      "end": 31,
+      "lens": 26,
+      "from": [
+        102,
+        -47,
+        9
+      ],
+      "to": [
+        98,
+        72,
+        10.5
+      ],
+      "aim_from": [
+        67,
+        82,
+        13
+      ],
+      "aim_to": [
+        64,
+        124,
+        11
+      ],
+      "note": "Follow the avenue from above the street. Use the bridge to measure the speed of the move.",
+      "note_zh": "從街道上方沿松智路前進，以近處的空橋看出移動的速度。"
+    },
+    {
+      "name": "Eight sections",
+      "name_zh": "八節",
+      "start": 31,
+      "end": 39,
+      "lens": 44,
+      "from": [
+        -145,
+        -163,
+        100
+      ],
+      "to": [
+        -115,
+        -122,
+        205
+      ],
+      "aim_from": [
+        0,
+        0,
+        139
+      ],
+      "aim_to": [
+        0,
+        0,
+        232
+      ],
+      "note": "Climb parallel to the façade. Count the horizontal setbacks against the vertical mullions.",
+      "note_zh": "沿帷幕外側上升，以垂直窗框為基準，觀察每一節外擴後收進的層次。"
+    },
+    {
+      "name": "The pendulum",
+      "name_zh": "風阻尼球",
+      "start": 39,
+      "end": 44,
+      "lens": 18.6,
+      "from": [
+        -2.46,
+        -8.12,
+        380.41
+      ],
+      "to": [
+        1.2,
+        -7.54,
+        380.59
+      ],
+      "aim_from": [
+        -0.08,
+        0,
+        378.87
+      ],
+      "aim_to": [
+        0.06,
+        0,
+        378.96
+      ],
+      "note": "Slide between the cable bundles. Watch the key light break across the seams of the steel plates.",
+      "note_zh": "從兩束鋼索之間橫移，讓主光在一層層鋼板的接縫處明暗交替。"
+    },
+    {
+      "name": "Crown",
+      "name_zh": "塔冠",
+      "start": 44,
+      "end": 51,
+      "lens": 31,
+      "from": [
+        129,
+        -159,
+        398
+      ],
+      "to": [
+        185,
+        -80,
+        447
+      ],
+      "aim_from": [
+        0,
+        0,
+        420
+      ],
+      "aim_to": [
+        0,
+        0,
+        463
+      ],
+      "note": "Climb toward the spire as the stepped edge turns away and the skyline drops behind it.",
+      "note_zh": "往塔尖爬升，讓退縮的塔緣轉向，背景天際線隨之下移。"
+    },
+    {
+      "name": "Blue hour",
+      "name_zh": "入夜",
+      "start": 51,
+      "end": 60,
+      "lens": 26,
+      "from": [
+        -410,
+        -720,
+        237
+      ],
+      "to": [
+        -620,
+        -786,
+        314
+      ],
+      "aim_from": [
+        23,
+        0,
+        250
+      ],
+      "aim_to": [
+        58,
+        28,
+        235
+      ],
+      "note": "Pull back to reveal the district again. Leave room around the spire as the city lights take over.",
+      "note_zh": "緩慢後退，讓整片街區再次入畫。塔尖四周留白，讓城市的燈慢慢接手。"
+    }
+  ]
+}

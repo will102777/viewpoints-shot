@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "title": "Yehliu Geopark",
+  "title_zh": "野柳地質公園",
+  "fps": 24,
+  "seconds": 60,
+  "shots": [
+    {
+      "name": "The narrow cape",
+      "name_zh": "收窄的岬角",
+      "start": 0,
+      "end": 9,
+      "lens": 24,
+      "from": [
+        -4,
+        -47,
+        7
+      ],
+      "to": [
+        -1,
+        -32,
+        4.1
+      ],
+      "aim_from": [
+        -2,
+        -27,
+        0.8
+      ],
+      "aim_to": [
+        0,
+        -5,
+        0.95
+      ],
+      "note": "Descend toward the bridge. Let the dark rock caps slip below frame as surf traces both sides of the cape.",
+      "note_zh": "從第一區往拱橋緩推下降，讓深色岩帽逐一滑出畫底，兩側的白浪勾出岬角收窄的地方。"
+    },
+    {
+      "name": "Between the rails",
+      "name_zh": "欄下的退浪",
+      "start": 9,
+      "end": 17,
+      "lens": 32,
+      "from": [
+        -0.3,
+        -9,
+        1.05
+      ],
+      "to": [
+        -0.3,
+        -1.6,
+        1.05
+      ],
+      "aim_from": [
+        -1.24,
+        -5.7,
+        0.25
+      ],
+      "aim_to": [
+        -1.4,
+        4.7,
+        0.45
+      ],
+      "note": "Glide low across the bridge. Glimpse foam draining between the posts, then lift the view toward the bend.",
+      "note_zh": "貼近橋面往第二區推進，從掠過的欄柱間瞥見白泡順著海蝕溝退去，稍抬鏡頭望向彎道。"
+    },
+    {
+      "name": "After the shower",
+      "name_zh": "雨後的步道",
+      "start": 17,
+      "end": 26,
+      "lens": 40,
+      "from": [
+        -7,
+        20,
+        0.25
+      ],
+      "to": [
+        -10.6,
+        26.2,
+        1.3
+      ],
+      "aim_from": [
+        -8.82,
+        23.18,
+        0
+      ],
+      "aim_to": [
+        -14,
+        37,
+        1.55
+      ],
+      "note": "Pass the wet footprints and rise over a rippling puddle. Reveal the narrow neck with the cap still lost against rock.",
+      "note_zh": "掠過半乾的鞋印，越過起皺的積水時抬高機位，先露出窄頸，岩帽仍和後方的岩塊疊在一起。"
+    },
+    {
+      "name": "A fleeting profile",
+      "name_zh": "側臉浮現",
+      "start": 26,
+      "end": 38,
+      "lens": 55,
+      "from": [
+        -12,
+        29,
+        1.45
+      ],
+      "to": [
+        -15.1,
+        29,
+        1.45
+      ],
+      "aim_from": [
+        -14,
+        37,
+        2.08
+      ],
+      "aim_to": [
+        -14,
+        37,
+        2.08
+      ],
+      "note": "Keep the rock still. Slide until a sliver of sky opens between nose and chin, then carry the camera just past it.",
+      "note_zh": "固定岩體，沿步道橫移，等鼻尖與下巴之間露出一線亮天，再多走半步，讓側臉慢慢散開。"
+    },
+    {
+      "name": "Under the cap",
+      "name_zh": "岩帽下的孔隙",
+      "start": 38,
+      "end": 50,
+      "lens": 135,
+      "from": [
+        -15.1,
+        29,
+        1.15
+      ],
+      "to": [
+        -15.6,
+        29,
+        1.15
+      ],
+      "aim_from": [
+        -14.06,
+        36.83,
+        1.66
+      ],
+      "aim_to": [
+        -14.22,
+        36.64,
+        2.53
+      ],
+      "note": "Move half a metre. Tilt up the diagonal joint until a sunlit rim crosses the shadow inside a deeper cavity.",
+      "note_zh": "沿步道再挪半公尺，順著斜向節理往上仰拍，讓近處孔緣的暖光掠過後方孔底的冷影。"
+    },
+    {
+      "name": "Back among rocks",
+      "name_zh": "回到岩群",
+      "start": 50,
+      "end": 60,
+      "lens": 28,
+      "from": [
+        -9,
+        23,
+        3
+      ],
+      "to": [
+        -3,
+        6,
+        10
+      ],
+      "aim_from": [
+        -13,
+        38,
+        1.8
+      ],
+      "aim_to": [
+        -8,
+        48,
+        1.1
+      ],
+      "note": "Retreat and rise. Let the Queen’s Head settle among the other caps as the winding path, surf and ridge reappear.",
+      "note_zh": "沿來路後退升高，讓女王頭回到一整片蕈狀岩裡，彎曲的步道、岸邊的白浪和單面山重新入畫。"
+    }
+  ]
+}

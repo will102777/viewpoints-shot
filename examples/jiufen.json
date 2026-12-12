@@ -1,0 +1,241 @@
+{
+  "version": 1,
+  "title": "Jiufen Old Street",
+  "title_zh": "九份老街",
+  "fps": 24,
+  "seconds": 60,
+  "shots": [
+    {
+      "name": "First lights",
+      "name_zh": "初上的燈火",
+      "start": 0,
+      "end": 8,
+      "lens": 28,
+      "from": [
+        -9,
+        61,
+        38
+      ],
+      "to": [
+        5,
+        61,
+        38
+      ],
+      "aim_from": [
+        -4,
+        -23,
+        18
+      ],
+      "aim_to": [
+        0,
+        4,
+        16
+      ],
+      "note": "Slide along the hillside. Let the roof ridges part to reveal the coast and the first lamps below.",
+      "note_zh": "沿著等高線橫移，讓前後兩排屋脊錯開，露出遠方海岸和坡下剛亮起的幾盞燈。"
+    },
+    {
+      "name": "Theater steps",
+      "name_zh": "戲院前的階梯",
+      "start": 8,
+      "end": 15,
+      "lens": 35,
+      "from": [
+        8,
+        -1.8,
+        1.5
+      ],
+      "to": [
+        2,
+        -1.3,
+        1.5
+      ],
+      "aim_from": [
+        -3,
+        0.6,
+        1.65
+      ],
+      "aim_to": [
+        -1.2,
+        2.1,
+        1.8
+      ],
+      "note": "Follow the wall on Qingbian Road. Clear an eave post to frame Shengping Theater and the first steps together.",
+      "note_zh": "沿輕便路貼牆前進，越過近處的簷柱，讓昇平戲院入口和豎崎路的第一段石階同時入鏡。"
+    },
+    {
+      "name": "Ticket window",
+      "name_zh": "售票口",
+      "start": 15,
+      "end": 22,
+      "lens": 65,
+      "from": [
+        -3.94,
+        0.24,
+        1.32
+      ],
+      "to": [
+        -3.44,
+        0.24,
+        1.32
+      ],
+      "aim_from": [
+        -3.42,
+        1.4,
+        1.24
+      ],
+      "aim_to": [
+        -3.27,
+        1.53,
+        1.22
+      ],
+      "note": "Slide half a metre. Shift focus from the worn frame to the inner ledge as the streetlight slips off the glass.",
+      "note_zh": "橫移半公尺，等街燈的倒影滑出玻璃，焦點從磨損的窗框移到售票口內側的檯緣。"
+    },
+    {
+      "name": "One drop",
+      "name_zh": "一滴簷水",
+      "start": 22,
+      "end": 29,
+      "lens": 50,
+      "from": [
+        -0.85,
+        1.83,
+        1.37
+      ],
+      "to": [
+        -0.42,
+        1.83,
+        1.37
+      ],
+      "aim_from": [
+        -0.13,
+        2.25,
+        1.12
+      ],
+      "aim_to": [
+        0.01,
+        2.08,
+        0.96
+      ],
+      "note": "Track along the step. Follow one drop over the rounded lip until it breaks a reflection on the tread below.",
+      "note_zh": "貼著階沿橫移，跟一滴簷水滑過磨圓的石邊，看它落到下一階，把積水裡的燈影打散。"
+    },
+    {
+      "name": "Under the eaves",
+      "name_zh": "穿過簷下",
+      "start": 29,
+      "end": 38,
+      "lens": 28,
+      "from": [
+        -0.35,
+        10,
+        5.15
+      ],
+      "to": [
+        0.57,
+        17.6,
+        7.91
+      ],
+      "aim_from": [
+        0,
+        15.6,
+        7.2
+      ],
+      "aim_to": [
+        1.38,
+        24,
+        10.13
+      ],
+      "note": "Climb Shuqi Road. Let a lantern sweep past the slower brickwork, then catch a bright opening under the eaves.",
+      "note_zh": "沿豎崎路拾階而上，近處燈籠比磚牆更快掠過鏡頭，從簷下望見轉角透進來的亮光。"
+    },
+    {
+      "name": "Tea by the window",
+      "name_zh": "臨窗的茶席",
+      "start": 38,
+      "end": 45,
+      "lens": 50,
+      "from": [
+        4.23,
+        20.36,
+        8.62
+      ],
+      "to": [
+        4.02,
+        20.81,
+        8.62
+      ],
+      "aim_from": [
+        3.29,
+        20.94,
+        8.53
+      ],
+      "aim_to": [
+        3.17,
+        21.09,
+        8.56
+      ],
+      "note": "Slip past a chair back at tray height. Keep the stairs reflected in the window and cut as the teapot drips.",
+      "note_zh": "貼著茶盤的高度移過椅背，讓窗上倒映的石階仍看得出坡向，壺嘴的水滴一落就切走。"
+    },
+    {
+      "name": "Jishan Street",
+      "name_zh": "轉進基山街",
+      "start": 45,
+      "end": 52,
+      "lens": 35,
+      "from": [
+        0.25,
+        38.4,
+        15.6
+      ],
+      "to": [
+        2.75,
+        40,
+        15.6
+      ],
+      "aim_from": [
+        2.2,
+        41.7,
+        15.58
+      ],
+      "aim_to": [
+        7.1,
+        40.7,
+        15.09
+      ],
+      "note": "Turn into Jishan Street. Pass under an awning and follow the swept edge of the water to the next lit doorway.",
+      "note_zh": "從階梯口轉進基山街，讓遮棚掠過畫面上緣，沿著門前掃開的水痕看向下一間亮燈的店。"
+    },
+    {
+      "name": "Beyond the rail",
+      "name_zh": "欄外的海岬",
+      "start": 52,
+      "end": 60,
+      "lens": 40,
+      "from": [
+        2,
+        48,
+        18.4
+      ],
+      "to": [
+        2,
+        51.5,
+        20.28
+      ],
+      "aim_from": [
+        1,
+        24,
+        12.9
+      ],
+      "aim_to": [
+        0,
+        -13,
+        12.1
+      ],
+      "note": "Rise behind the rail and pull back. Hold one warm lamp against the falling roofline with the headland beyond.",
+      "note_zh": "從欄杆後方抬升後拉，讓一盞暖燈留在逐層下降的屋頂之間，遠處仍看得清海岬的輪廓。"
+    }
+  ]
+}

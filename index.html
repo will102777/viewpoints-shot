@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Plan a camera walk through a real place. Compare a 3D layout with the finished Taipei 101 film, inspect camera paths and bring a shot list into Blender.">
+<meta name="theme-color" content="#f6f5f0">
+<meta property="og:title" content="viewpoints-shot — Camera plans for Blender">
+<meta property="og:image" content="https://will102777.github.io/viewpoints-shot/media/cover.jpg">
+<title>viewpoints-shot — Camera plans for Blender</title>
+<link rel="icon" href="web/mark.svg">
+<link rel="stylesheet" href="web/style.css">
+<script defer src="web/examples.js"></script>
+<script defer src="web/plan.js"></script>
+<script defer src="web/app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+  <div class="brand"><img src="web/mark.svg" width="34" height="34" alt="">viewpoints-shot</div>
+  <span class="sub" data-en="Camera planner for Blender" data-zh="Blender 運鏡規劃"></span>
+  <nav>
+    <button id="help" class="plain" data-icon="help" data-en="How it works" data-zh="使用方法"></button>
+    <button id="lang" class="plain" data-icon="globe">繁中</button>
+    <button id="import" class="line" data-icon="upload" data-en="Import" data-zh="匯入"></button>
+    <button id="new" class="solid" data-icon="plus" data-en="New location" data-zh="新地點"></button>
+  </nav>
+</div></header>
+<main class="wrap">
+  <section class="intro">
+    <div class="group">
+      <h1><button id="places" aria-haspopup="true" aria-expanded="false" aria-controls="list"><span id="title"></span><i data-icon="down"></i></button></h1>
+      <div id="list" class="menu" hidden></div>
+    </div>
+    <span id="stats"></span>
+    <div class="group push">
+      <button id="export" class="line" aria-haspopup="true" aria-expanded="false" aria-controls="files" data-icon="download"><span data-en="Export" data-zh="匯出"></span><i data-icon="down"></i></button>
+      <div class="menu" id="files" hidden>
+        <button id="json" data-icon="file" data-en="Camera plan · JSON" data-zh="運鏡計畫 · JSON"></button>
+        <button id="csv" data-icon="table" data-en="Shot list · CSV" data-zh="分鏡表 · CSV"></button>
+        <button id="blender" data-icon="box" data-en="Open in Blender…" data-zh="帶進 Blender…"></button>
+      </div>
+    </div>
+  </section>
+  <div class="stage">
+    <section id="screen">
+      <video id="film" playsinline muted preload="metadata" poster="media/sunset.jpg" src="media/taipei.mp4"></video>
+      <canvas id="plot" hidden></canvas>
+      <div class="floating">
+        <div id="modes"><button id="final" aria-pressed="true" data-en="Render" data-zh="成片"></button><button id="layout" aria-pressed="false" data-en="Layout" data-zh="預演"></button><button id="path" aria-pressed="false" data-en="Path" data-zh="軌跡"></button></div>
+        <button id="expand" class="square" data-icon="expand" aria-label="Fullscreen"></button>
+      </div>
+      <div class="transport">
+        <button id="play" class="square" aria-label="Play" data-icon="play"></button>
+        <span class="mono" id="stamp"></span>
+        <input type="range" id="seek" min="0" value="0" step="1" aria-label="Timeline">
+        <span class="mono" id="total"></span>
+      </div>
+    </section>
+    <section class="details">
+      <div class="row"><span id="current" class="mono"></span>
+        <button id="prev" class="square" data-icon="left" aria-label="Previous shot"></button>
+        <button id="next" class="square" data-icon="right" aria-label="Next shot"></button>
+      </div>
+      <h2 id="shot"></h2>
+      <p id="note"></p>
+      <dl>
+        <div><dt data-en="Lens" data-zh="焦段"></dt><dd id="lens"></dd></div>
+        <div><dt data-en="Travel" data-zh="移動距離"></dt><dd id="travel"></dd></div>
+        <div><dt data-en="Elevation Δ" data-zh="高度差"></dt><dd id="rise"></dd></div>
+      </dl>
+      <div id="detailpath"><canvas id="minimap"></canvas>
+        <div class="axis"><span class="mono" data-en="CAMERA PATH" data-zh="攝影機路徑"></span><button id="xy" aria-pressed="true">XY</button><button id="xz" aria-pressed="false">XZ</button></div>
+      </div>
+    </section>
+  </div>
+  <section class="sequence">
+    <div class="row"><h3 data-en="Sequence" data-zh="鏡頭序列"></h3><span id="frame" class="mono"></span></div>
+    <div id="rail"></div>
+  </section>
+  <footer><span id="status"></span><a href="https://github.com/will102777/viewpoints-shot" rel="noreferrer" target="_blank" data-icon="arrow">GitHub</a></footer>
+</main>
+<dialog id="compose">
+  <button class="close square" aria-label="Close" data-icon="x"></button>
+  <div id="config">
+    <div class="mono tag" data-en="01 / LOCATION BRIEF" data-zh="01 / 場景設定"></div>
+    <h2 data-en="Where do we go next?" data-zh="下一幕，去哪裡？"></h2>
+    <p data-en="Create a prompt to use in your preferred AI assistant. Your inputs stay in this tab." data-zh="產生一份可交給 AI 助理的提示詞。輸入內容只會留在這個分頁。"></p>
+    <form id="promptForm">
+      <div class="switch"><button type="button" id="makePlan" aria-pressed="true" data-en="Camera plan · JSON" data-zh="運鏡計畫 · JSON"></button><button type="button" id="makeBrief" aria-pressed="false" data-en="Creative brief" data-zh="拍攝提示詞"></button></div>
+      <label><span data-en="Place" data-zh="地點"></span><input id="place" maxlength="160" required pattern=".*\S.*" placeholder="Dotonbori, Osaka"></label>
+      <div class="two"><label><span data-en="Duration · seconds" data-zh="片長（秒）"></span><input id="duration" type="number" min="2" max="600" value="60" required></label>
+      <label><span data-en="Frames per second" data-zh="每秒影格數"></span><select id="fps"><option>24</option><option>25</option><option>30</option><option>48</option><option>50</option><option>60</option></select></label></div>
+      <label><span data-en="Direction · optional" data-zh="導演提示（選填）"></span><textarea id="mood" maxlength="700" rows="3" placeholder="First light. Follow a shopkeeper’s wet footprints."></textarea></label>
+      <button type="submit" class="solid wide" data-icon="arrow" data-en="Build prompt" data-zh="產生提示詞"></button>
+    </form>
+  </div>
+  <div id="ready" hidden>
+    <div class="mono tag" data-en="02 / SHOT PLAN" data-zh="02 / 分鏡規劃"></div>
+    <h2 data-en="Take this to your AI assistant" data-zh="將提示詞交給 AI 助理"></h2>
+    <p id="copyHelp"></p>
+    <textarea spellcheck="false" id="result" aria-label="Prompt" readonly rows="9"></textarea>
+    <div class="row"><button id="back" class="line" data-icon="left" data-en="Edit" data-zh="修改"></button><button id="copy" class="solid" data-icon="copy" data-en="Copy prompt" data-zh="複製提示詞"></button></div>
+    <button class="plain wide" id="importNext" data-en="I have a plan to import" data-zh="我有分鏡檔要匯入"></button>
+  </div>
+</dialog>
+<dialog id="importer">
+  <button class="close square" aria-label="Close" data-icon="x"></button>
+  <div class="mono tag">JSON　/　1 MiB</div>
+  <h2 data-en="Import a plan" data-zh="匯入運鏡計畫"></h2>
+  <p data-en="Choose a viewpoints-shot JSON file or paste your assistant’s reply. A successful import replaces the custom plan in this tab." data-zh="選取 viewpoints-shot JSON 檔或貼上 AI 助理的回覆。成功匯入後，此分頁的自訂計畫會換成新版。"></p>
+  <button class="line wide" data-icon="upload" id="filepick" data-en="Choose JSON file" data-zh="選擇 JSON 檔"></button>
+  <textarea spellcheck="false" aria-label="JSON" id="pasted" rows="7" placeholder='{ "version": 1, "title": "…", "shots": […] }'></textarea>
+  <p role="alert" id="problem"></p>
+  <button class="solid wide" id="useText" data-en="Preview pasted plan" data-zh="預覽貼上的計畫"></button>
+</dialog>
+<dialog id="guide"><button class="close square" aria-label="Close" data-icon="x"></button><div id="manual"></div></dialog>
+<input hidden type="file" id="upload" accept=".json,application/json">
+<div role="status" id="toast" hidden></div>
+<noscript>Enable JavaScript for the planner, or open examples/taipei.json in a text editor.</noscript>
+</body>
+</html>

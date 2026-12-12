@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.blend[0-9]*
+*.blend
+!examples/taipei.blend
+*.csv
+frames/
+.DS_Store
+Thumbs.db
+node_modules/

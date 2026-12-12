@@ -1,0 +1,23 @@
+name: Propose a location · 提名地點
+description: Describe one camera move in a place you know.
+title: "[Location] "
+body:
+  - type: input
+    id: place
+    attributes:
+      label: Place and region · 地點與地區
+      placeholder: Bologna, Italy
+    validations:
+      required: true
+  - type: textarea
+    id: move
+    attributes:
+      label: What passes the lens and what does it reveal? · 鏡頭移動會看見什麼？
+      description: Give one detail that would identify the location without a sign.
+    validations:
+      required: true
+  - type: textarea
+    id: reference
+    attributes:
+      label: Public references · 公開資料
+      description: A map or reference link is useful. Leave out private information.

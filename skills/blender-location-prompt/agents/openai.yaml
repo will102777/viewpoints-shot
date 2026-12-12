@@ -1,0 +1,4 @@
+interface:
+  display_name: "viewpoints-shot for Blender"
+  short_description: "Turn a place into a Blender brief or camera plan"
+  default_prompt: "Use $blender-location-prompt to write a Blender walkthrough brief for the porticoes of Bologna as the rain stops."

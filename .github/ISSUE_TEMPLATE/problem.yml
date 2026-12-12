@@ -1,0 +1,23 @@
+name: Report a problem · 回報問題
+description: Share a reproducible issue with the planner, skill or Blender scene.
+title: "[Bug] "
+body:
+  - type: input
+    id: environment
+    attributes:
+      label: Browser, Blender or agent version · 使用環境
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps and smallest example · 重現方式
+      description: Include the shot number and frame if relevant. Remove private data.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual result · 預期和實際結果
+    validations:
+      required: true

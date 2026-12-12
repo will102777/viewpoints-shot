@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "title": "Zhengbin Fishing Harbor",
+  "title_zh": "正濱漁港",
+  "fps": 24,
+  "seconds": 30,
+  "shots": [
+    {
+      "name": "Across the basin",
+      "name_zh": "隔港看彩屋",
+      "start": 0,
+      "end": 6,
+      "lens": 24,
+      "from": [
+        -2,
+        -7,
+        3.4
+      ],
+      "to": [
+        0,
+        -7,
+        3.4
+      ],
+      "aim_from": [
+        0,
+        70,
+        4.2
+      ],
+      "aim_to": [
+        0,
+        43,
+        -0.7
+      ],
+      "note": "Track two metres right. Let the near shelter slide clear of the yellow wall and its reflection beside the dark shop.",
+      "note_zh": "沿平台向右平移兩公尺，等近岸棚架讓開，看對岸黃牆和深灰店面並排映進港水裡。"
+    },
+    {
+      "name": "The drag mark",
+      "name_zh": "積灰裡的弧線",
+      "start": 6,
+      "end": 11,
+      "lens": 35,
+      "from": [
+        -4.8,
+        -1.44,
+        0.35
+      ],
+      "to": [
+        -1.41,
+        -0.77,
+        0.35
+      ],
+      "aim_from": [
+        -0.34,
+        -0.35,
+        0.08
+      ],
+      "aim_to": [
+        0,
+        -0.08,
+        0.17
+      ],
+      "note": "Skim the dry quay past a seam. Follow the arc in the dust to the loop beneath the yellow bollard cap.",
+      "note_zh": "低低掠過乾燥碼頭的水泥接縫，順著積灰裡的一道弧形拖痕，找到黃頂繫纜樁下的繩眼。"
+    },
+    {
+      "name": "Taking the strain",
+      "name_zh": "纜繩受力",
+      "start": 11,
+      "end": 18,
+      "lens": 70,
+      "from": [
+        -0.31,
+        -0.96,
+        0.25
+      ],
+      "to": [
+        0.04,
+        -0.96,
+        0.25
+      ],
+      "aim_from": [
+        -0.07,
+        -0.08,
+        0.19
+      ],
+      "aim_to": [
+        0.09,
+        -0.05,
+        0.17
+      ],
+      "note": "Slide 35 cm as the rail shifts behind the cap. Keep the loop fixed while the free span draws taut and sags again.",
+      "note_zh": "橫移三十五公分，讓船欄從樁帽後方錯開。繩眼壓在樁頸上不動，懸空的纜繩繃緊又垂下。"
+    },
+    {
+      "name": "Beyond the bow",
+      "name_zh": "船頭外的水紋",
+      "start": 18,
+      "end": 23,
+      "lens": 50,
+      "from": [
+        -0.63,
+        -0.86,
+        1.2
+      ],
+      "to": [
+        -0.13,
+        -0.86,
+        1.2
+      ],
+      "aim_from": [
+        0.56,
+        2.63,
+        -0.1
+      ],
+      "aim_to": [
+        0,
+        12.5,
+        -1.1
+      ],
+      "note": "Slide half a metre toward the bow. Tilt up past the gunwale until the wake breaks the yellow reflection.",
+      "note_zh": "往船頭側移半公尺，等船舷劃過畫面下緣再輕輕抬鏡，看回波把船頭外的黃色倒影切碎。"
+    },
+    {
+      "name": "Color returns",
+      "name_zh": "黃牆入畫",
+      "start": 23,
+      "end": 30,
+      "lens": 28,
+      "from": [
+        0,
+        -7,
+        3.25
+      ],
+      "to": [
+        0,
+        -7,
+        3.7
+      ],
+      "aim_from": [
+        0,
+        5,
+        -1.1
+      ],
+      "aim_to": [
+        0,
+        70,
+        3.2
+      ],
+      "note": "Match the yellow ripples. Rise above the shelter and tilt up to bring the wall, dark sign and hillside back into view.",
+      "note_zh": "接回平台下方的黃色水紋，邊升高邊仰拍，讓棚頂沉到畫底，黃牆、黑招牌和山坡依次入畫。"
+    }
+  ]
+}
